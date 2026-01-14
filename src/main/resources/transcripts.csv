@@ -1,0 +1,6 @@
+userId,ts,text,hourOfDay,dayOfWeek,userStreakDays,lastCrisisHoursAgo,phq9,gad7
+u-201,1694791000000,"I’m feeling okay today, a bit anxious but hopeful about tomorrow.",11,2,4,,7,8
+u-202,1694791100000,"Everything is a disaster. Nothing works. I ruined my chances.",23,6,1,20,12,16
+u-203,1694791200000,"I don’t want to die. I just feel empty and lost lately.",1,7,0,10,18,19
+u-204,1694791300000,"People must think I’m useless. Everyone thinks I’m failing.",18,3,9,,5,6
+u-205,1694791400000,"Feeling calm after a long walk. Better than yesterday.",16,4,12,,3,5
